@@ -1,0 +1,28 @@
+# dependências
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# expo / react native
+.expo/
+.expo-shared/
+
+# build
+android/
+ios/
+web-build/
+
+# ambiente
+.env
+.env.local
+.env.*.local
+
+# vídeos e mídias pesadas
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# sistema
+.DS_Store
+Thumbs.db
